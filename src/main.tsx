@@ -32,7 +32,7 @@ const queryClient = new QueryClient({
 })
 
 // Base coerente con vite.config.ts: in dev e su GitHub Pages l'app vive sotto
-// /aikido-app/. Il basename del router è la stessa base senza slash finale.
+// /aikido-app-static/. Il basename del router è la stessa base senza slash finale.
 const BASENAME = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '') || '/'
 
 createRoot(document.getElementById('root')!).render(

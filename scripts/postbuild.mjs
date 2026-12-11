@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // GitHub Pages non conosce gli SPA fallback: si copia la shell come 404.html
-// (così ogni deep link /aikido-app/app/... risponde comunque) e si aggiunge
+// (così ogni deep link /aikido-app-static/app/... risponde comunque) e si aggiunge
 // .nojekyll per disattivare il processing Jekyll del branch/pages.
 import { copyFileSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'

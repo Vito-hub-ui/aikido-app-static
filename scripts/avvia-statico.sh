@@ -15,5 +15,5 @@ if [ ! -d node_modules ]; then
 fi
 
 echo "[avvia] Aikidō no Michi — variante statica"
-echo "[avvia] URL: http://localhost:5174/aikido-app/  (Ctrl+C per fermare)"
+echo "[avvia] URL: http://localhost:5174/aikido-app-static/  (Ctrl+C per fermare)"
 exec npm run dev

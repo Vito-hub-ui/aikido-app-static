@@ -1,0 +1,18 @@
+{
+  "name": "Aikidō no Michi",
+  "short_name": "Aikidō",
+  "description": "Programma d’esami Aikikai d’Italia dal 6° kyū al 4° dan: tecniche, ashisabaki, glossario, diario di pratica e quiz.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f1e8",
+  "theme_color": "#7e1f1a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
